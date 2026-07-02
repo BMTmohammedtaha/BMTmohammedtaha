@@ -1,6 +1,6 @@
 ![](https://komarev.com/ghpvc/?username=BMTmohammedtaha&color=blueviolet&style=for-the-badge&label=VISITORS)
 
-<h1 align="center">Mohammed Taha Belbia</h1>
+<h1 align="center">Mohammed Taha [BMT]</h1>
 <h3 align="center">Senior Full-Stack Developer · PHP · Laravel · React · Next.js · TypeScript</h3>
 
 <p align="center">
