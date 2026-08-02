@@ -4,8 +4,8 @@
 <h3 align="center">Senior Full-Stack Developer · PHP · Laravel · React · Next.js · TypeScript</h3>
 
 <p align="center">
-  <a href="https://mohammedtaha.dz">🌐 mohammedtaha.dz</a> &nbsp;·&nbsp;
-  <a href="mailto:info@mohammedtaha.dz">✉️ info@mohammedtaha.dz</a> &nbsp;·&nbsp;
+  <a href="https://mohammedtaha.site">🌐 mohammedtaha.site</a> &nbsp;·&nbsp;
+  <a href="mailto:info@mohammedtaha.site">✉️ info@mohammedtaha.site</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/bmt-mohammedtaha/">💼 LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://x.com/BmtMohammedTaha">𝕏 Twitter</a> &nbsp;·&nbsp;
   📍 Oran, Algeria
@@ -120,21 +120,10 @@ A modular PHP framework featuring routing, database abstraction, caching, and fi
 ## 🌐 Languages
 
 **Arabic** — Native &nbsp;|&nbsp; **English** — Professional Working Proficiency
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BMTmohammedtaha&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BMTmohammedtaha&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
 ---
 
 <p align="center">
-  <a href="https://mohammedtaha.dz">🌐 Website</a> &nbsp;·&nbsp;
+  <a href="https://mohammedtaha.site">🌐 Website</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/bmt-mohammedtaha/">💼 LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://x.com/BmtMohammedTaha">𝕏 Twitter</a> &nbsp;·&nbsp;
   <a href="https://facebook.com/BmtMohammedTaha">Facebook</a> &nbsp;·&nbsp;
